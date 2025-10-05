@@ -1,0 +1,611 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 16px;
+  /* Eye-comforting Space theme colors */
+  --background: #12202E;
+  --foreground: #DFDFDF;
+  --card: #182A3B;
+  --card-foreground: #DFDFDF;
+  --popover: #182A3B;
+  --popover-foreground: #DFDFDF;
+  --primary: #95343F;
+  --primary-foreground: #DFDFDF;
+  --secondary: #5C2331;
+  --secondary-foreground: #DFDFDF;
+  --muted: rgba(24, 42, 59, 0.6);
+  --muted-foreground: #D2AAAD;
+  --accent: #5C2331;
+  --accent-foreground: #DFDFDF;
+  --destructive: #95343F;
+  --destructive-foreground: #DFDFDF;
+  --border: rgba(210, 170, 173, 0.2);
+  --input: rgba(24, 42, 59, 0.8);
+  --input-background: rgba(24, 42, 59, 0.6);
+  --switch-background: rgba(24, 42, 59, 0.8);
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: #95343F;
+  
+  /* Space-themed accent colors */
+  --midnight-navy: #12202E;
+  --space-blue: #182A3B;
+  --mars-burgundy: #5C2331;
+  --crimson-orbit: #95343F;
+  --dusty-rose: #D2AAAD;
+  --stellar-gray: #DFDFDF;
+  
+  /* Glassmorphism with warm tones */
+  --glass-bg: rgba(24, 42, 59, 0.3);
+  --glass-border: rgba(210, 170, 173, 0.15);
+  --glass-shadow: 0 8px 32px rgba(18, 32, 46, 0.6);
+  
+  --chart-1: var(--crimson-orbit);
+  --chart-2: var(--mars-burgundy);
+  --chart-3: var(--dusty-rose);
+  --chart-4: var(--space-blue);
+  --chart-5: #C8957F;
+  --radius: 0.625rem;
+  --sidebar: var(--space-blue);
+  --sidebar-foreground: var(--stellar-gray);
+  --sidebar-primary: var(--crimson-orbit);
+  --sidebar-primary-foreground: var(--stellar-gray);
+  --sidebar-accent: var(--mars-burgundy);
+  --sidebar-accent-foreground: var(--stellar-gray);
+  --sidebar-border: rgba(210, 170, 173, 0.2);
+  --sidebar-ring: var(--crimson-orbit);
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.145 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.145 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.985 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.396 0.141 25.723);
+  --destructive-foreground: oklch(0.637 0.237 25.331);
+  --border: oklch(0.269 0 0);
+  --input: oklch(0.269 0 0);
+  --ring: oklch(0.439 0 0);
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(0.269 0 0);
+  --sidebar-ring: oklch(0.439 0 0);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  
+  /* Space theme colors */
+  --color-midnight-navy: var(--midnight-navy);
+  --color-space-blue: var(--space-blue);
+  --color-mars-burgundy: var(--mars-burgundy);
+  --color-crimson-orbit: var(--crimson-orbit);
+  --color-dusty-rose: var(--dusty-rose);
+  --color-stellar-gray: var(--stellar-gray);
+  
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/**
+ * Base typography. This is not applied to elements which have an ancestor with a Tailwind text class.
+ */
+@layer base {
+  :where(:not(:has([class*=" text-"]), :not(:has([class^="text-"])))) {
+    h1 {
+      font-size: var(--text-2xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h2 {
+      font-size: var(--text-xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h3 {
+      font-size: var(--text-lg);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h4 {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    p {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+
+    label {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    button {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    input {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+  }
+}
+
+html {
+  font-size: var(--font-size);
+}
+
+/* Space-themed animations and effects */
+@keyframes starfield {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-100vh);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px) rotateX(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotateX(2deg);
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(149, 52, 63, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(149, 52, 63, 0.7);
+  }
+}
+
+@keyframes rotate-planet {
+  0% {
+    transform: rotateY(0deg);
+  }
+  100% {
+    transform: rotateY(360deg);
+  }
+}
+
+@keyframes orbit {
+  0% {
+    transform: rotate(0deg) translateX(60px) rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg) translateX(60px) rotate(-360deg);
+  }
+}
+
+@keyframes hologram-flicker {
+  0%, 98%, 100% {
+    opacity: 1;
+  }
+  99% {
+    opacity: 0.9;
+  }
+}
+
+@keyframes data-stream {
+  0% {
+    transform: translateY(100px);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-100px);
+    opacity: 0;
+  }
+}
+
+@keyframes warm-pulse {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(210, 170, 173, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(210, 170, 173, 0.6);
+  }
+}
+
+.glass-panel {
+  background: var(--glass-bg);
+  backdrop-filter: blur(20px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  border-radius: var(--radius);
+}
+
+.stellar-border {
+  border: 1px solid var(--crimson-orbit);
+  box-shadow: 0 0 10px rgba(149, 52, 63, 0.4);
+}
+
+.float-animation {
+  animation: float 6s ease-in-out infinite;
+}
+
+.pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+.warm-pulse {
+  animation: warm-pulse 3s ease-in-out infinite;
+}
+
+.rotate-planet {
+  animation: rotate-planet 20s linear infinite;
+}
+
+.orbit-animation {
+  animation: orbit 30s linear infinite;
+}
+
+.hologram-effect {
+  animation: hologram-flicker 4s ease-in-out infinite;
+  background: linear-gradient(45deg, rgba(149, 52, 63, 0.15), rgba(92, 35, 49, 0.1));
+}
+
+.data-stream {
+  animation: data-stream 3s linear infinite;
+}
+
+.cosmic-bg {
+  background: radial-gradient(ellipse at top, var(--space-blue) 0%, var(--midnight-navy) 50%, #0D1621 100%);
+}
+
+.starfield {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 200vh;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.star {
+  position: absolute;
+  background: var(--stellar-gray);
+  border-radius: 50%;
+  animation: starfield 20s linear infinite;
+}
+
+.star.small {
+  width: 1px;
+  height: 1px;
+  opacity: 0.6;
+  background: var(--dusty-rose);
+}
+
+.star.medium {
+  width: 2px;
+  height: 2px;
+  box-shadow: 0 0 6px rgba(210, 170, 173, 0.8);
+  opacity: 0.8;
+  background: var(--dusty-rose);
+}
+
+.star.large {
+  width: 3px;
+  height: 3px;
+  box-shadow: 0 0 12px rgba(149, 52, 63, 0.7);
+  background: var(--crimson-orbit);
+  opacity: 0.9;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--space-blue);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--crimson-orbit);
+  border-radius: 4px;
+  box-shadow: 0 0 10px rgba(149, 52, 63, 0.4);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #A73E4C;
+  box-shadow: 0 0 15px rgba(149, 52, 63, 0.6);
+}
+
+/* Custom Cursor Styles */
+* {
+  cursor: none !important;
+}
+
+.custom-cursor-dot {
+  position: fixed;
+  width: 12px;
+  height: 12px;
+  background: var(--crimson-orbit);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  box-shadow: 0 0 20px rgba(149, 52, 63, 0.8),
+              0 0 40px rgba(149, 52, 63, 0.4),
+              inset 0 0 10px rgba(255, 255, 255, 0.5);
+  mix-blend-mode: screen;
+}
+
+.custom-cursor-ring {
+  position: fixed;
+  width: 40px;
+  height: 40px;
+  border: 2px solid var(--dusty-rose);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9998;
+  box-shadow: 0 0 10px rgba(210, 170, 173, 0.5),
+              inset 0 0 10px rgba(210, 170, 173, 0.2);
+  opacity: 0.6;
+}
+
+.cursor-particle {
+  position: fixed;
+  width: 4px;
+  height: 4px;
+  background: var(--mars-burgundy);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9997;
+  opacity: 0.7;
+  box-shadow: 0 0 10px rgba(92, 35, 49, 0.8);
+}
+
+.cursor-glow {
+  position: fixed;
+  width: 60px;
+  height: 60px;
+  background: radial-gradient(circle, rgba(149, 52, 63, 0.4) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9996;
+  filter: blur(10px);
+  mix-blend-mode: screen;
+}
+
+/* Cursor animations */
+@keyframes cursor-pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.2);
+    opacity: 0.8;
+  }
+}
+
+/* Interactive elements get special data attribute for cursor detection */
+button, a, input, [role="button"] {
+  position: relative;
+}
+
+button:hover .custom-cursor-dot,
+a:hover .custom-cursor-dot,
+input:hover .custom-cursor-dot {
+  animation: cursor-pulse 1s ease-in-out infinite;
+}
+
+/* Planet Visualization - Pseudo-3D Orbit Animations */
+@keyframes orbit-ellipse {
+  0% {
+    transform: translate(-50%, -50%) 
+               rotate(-20deg) 
+               translateX(140px) 
+               translateY(0px) 
+               rotate(20deg)
+               scale(0.9);
+    filter: blur(0.5px);
+    z-index: 1;
+  }
+  25% {
+    transform: translate(-50%, -50%) 
+               rotate(-20deg) 
+               translateX(0px) 
+               translateY(-100px) 
+               rotate(20deg)
+               scale(1.1);
+    filter: blur(0px);
+    z-index: 3;
+  }
+  50% {
+    transform: translate(-50%, -50%) 
+               rotate(-20deg) 
+               translateX(-140px) 
+               translateY(0px) 
+               rotate(20deg)
+               scale(0.9);
+    filter: blur(0.5px);
+    z-index: 1;
+  }
+  75% {
+    transform: translate(-50%, -50%) 
+               rotate(-20deg) 
+               translateX(0px) 
+               translateY(100px) 
+               rotate(20deg)
+               scale(1.05);
+    filter: blur(0px);
+    z-index: 2;
+  }
+  100% {
+    transform: translate(-50%, -50%) 
+               rotate(-20deg) 
+               translateX(140px) 
+               translateY(0px) 
+               rotate(20deg)
+               scale(0.9);
+    filter: blur(0.5px);
+    z-index: 1;
+  }
+}
+
+@keyframes planet-surface-spin {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(33.333%);
+  }
+}
+
+@keyframes star-pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.95;
+    transform: scale(1.05);
+  }
+}
+
+@keyframes atmosphere-pulse {
+  0%, 100% {
+    opacity: 0.7;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+
+@keyframes discovery-pulse {
+  0% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 0.6;
+  }
+  50% {
+    transform: translate(-50%, -50%) scale(1.3);
+    opacity: 0;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1.5);
+    opacity: 0;
+  }
+}
+
+@keyframes ring-shadow-opacity {
+  0%, 40% {
+    opacity: 0.8;
+  }
+  45%, 95% {
+    opacity: 0.2;
+  }
+  100% {
+    opacity: 0.8;
+  }
+}
+
+@keyframes ring-shadow-on-planet {
+  0%, 35% {
+    opacity: 0.1;
+  }
+  40%, 90% {
+    opacity: 0.8;
+  }
+  95%, 100% {
+    opacity: 0.1;
+  }
+}
+
+.planet-orbit-container {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+}
+
+.star-container {
+  z-index: 2;
+}
